@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="arena" aria-labelledby="game-title">
+        <div class="scorebar" aria-label="Scoreboard">
+          <div>
+            <span class="score-label">You</span>
+            <strong id="player-score">0</strong>
+          </div>
+          <div>
+            <span class="score-label">Draws</span>
+            <strong id="tie-score">0</strong>
+          </div>
+          <div>
+            <span class="score-label">CPU</span>
+            <strong id="computer-score">0</strong>
+          </div>
+        </div>
+
+        <header class="game-header">
+          <p class="eyebrow">Best reflexes win</p>
+          <h1 id="game-title">Rock Paper Scissors</h1>
+          <p id="status-text" class="status-text">Pick your move.</p>
+        </header>
+
+        <div class="duel" aria-live="polite">
+          <article class="fighter">
+            <span class="fighter-name">You</span>
+            <div id="player-token" class="token token-player">?</div>
+            <span id="player-choice" class="choice-label">Waiting</span>
+          </article>
+
+          <div class="versus">VS</div>
+
+          <article class="fighter">
+            <span class="fighter-name">Computer</span>
+            <div id="computer-token" class="token token-computer">?</div>
+            <span id="computer-choice" class="choice-label">Ready</span>
+          </article>
+        </div>
+
+        <div class="controls" aria-label="Choose your move">
+          <button class="move-button" data-choice="r" type="button">
+            <span class="move-icon rock"></span>
+            <span>Rock</span>
+          </button>
+          <button class="move-button" data-choice="p" type="button">
+            <span class="move-icon paper"></span>
+            <span>Paper</span>
+          </button>
+          <button class="move-button" data-choice="s" type="button">
+            <span class="move-icon scissors"></span>
+            <span>Scissors</span>
+          </button>
+        </div>
+
+        <footer class="action-row">
+          <button id="reset-button" class="ghost-button" type="button">Reset score</button>
+          <span id="round-count" class="round-count">Round 0</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
